@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="./image.png">
+    <title>Eurolight Manzil</title>
+    <style>
+        :root {
+            --orange: #ff9a3c;
+            /* sabzi rang */
+            --white: #ffffff;
+            --text: #222;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        body {
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: var(--white);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 40px 16px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 760px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            background: linear-gradient(180deg, var(--orange) 0%, #ffd9b3 40%, var(--white) 100%);
+        }
+
+        header {
+            padding: 40px 28px;
+            text-align: center;
+            background: transparent;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            letter-spacing: 0.6px;
+            margin-bottom: 10px;
+            color: #2b2b2b;
+        }
+
+        .contact {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 10px 18px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.95);
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 600;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+
+        main {
+            padding: 28px;
+            background: var(--white);
+            text-align: center;
+        }
+
+        .address,
+        .phone {
+            font-size: 1.05rem;
+            color: #333;
+            margin-top: 6px;
+        }
+
+        /* responsivlik */
+        @media (max-width:480px) {
+            h1 {
+                font-size: 1.6rem
+            }
+
+            .card {
+                padding-bottom: 8px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="card" role="region" aria-label="Eurolight sahifasi">
+        <header>
+            <h1>Eurolight</h1>
+            <a class="contact" href="mailto:info@example.com">Bog'lanish</a>
+        </header>
+
+        <main>
+            <div class="con">
+                <div class="address"><a href="https://maps.app.goo.gl/KJUK6Ya7UspqQtvm7">Manzil: Oxangaron yo'li</a></div>
+                <div class="phone">Tel: <a href="tel:+998814030700">+998 81 403 07 00</a></div>
+                <div class="telegram">telegram: <a href="@shahriyor_keldiyev">shahriyor_keldiyev</a></div>
+            </div>
+        </main>
+    </section>
+</body>
+
+</html>

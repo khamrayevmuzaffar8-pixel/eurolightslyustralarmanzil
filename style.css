@@ -1,0 +1,13 @@
+.con  a{
+   text-decoration: none;
+   color: black;
+}
+
+.con a:hover{
+    color: rgb(85, 186, 42);
+}
+
+body{
+    background-color: gray;
+}
+
